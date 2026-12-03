@@ -1,0 +1,13 @@
+:root { --fondo: #fbfaf7; --texto: #1f2328; --suave: #59636e; --linea: #e4e1da; --acento: #2f5d50; }
+@media (prefers-color-scheme: dark) { :root { --fondo: #16181b; --texto: #e6e6e3; --suave: #a3a8ae; --linea: #2c3035; --acento: #8cc5b2; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 72px; }
+nav { display: flex; gap: 18px; font-size: 15px; margin-bottom: 40px; flex-wrap: wrap; }
+nav a { color: var(--suave); text-decoration: none; }
+nav a[aria-current] { color: var(--acento); font-weight: 600; }
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 32px 0 8px; }
+p.sub { color: var(--suave); margin: 0 0 28px; }
+a { color: var(--acento); }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--linea); color: var(--suave); font-size: 14px; }
